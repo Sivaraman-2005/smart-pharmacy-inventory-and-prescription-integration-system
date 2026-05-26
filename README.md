@@ -24,18 +24,6 @@ This project integrates pharmacy inventory, prescription and transaction data us
 - Aggregator
 - Transaction Control
 
-## Project Architecture
-(Add architecture image)
-
-## Mappings
-(Add screenshots)
-
-## Power BI Dashboards
-(Add dashboard screenshots)
-
-## Taskflow
-(Add taskflow screenshot)
-
 ## Outcome
 Built an end-to-end healthcare ETL analytics system.# smart-pharmacy-inventory-and-prescription-integration-system
 Healthcare ETL project using Informatica IICS, Oracle and Power BI
