@@ -1,0 +1,75 @@
+1. Create Oracle tables
+2. Insert sample data
+3. Create CSV files
+4. Create Informatica connections
+5. Create source/target objects
+6. Build mappings
+7. Implement validations
+8. Configure incremental loading
+9. Create taskflows
+10. Create reject handling
+11. Build Power BI dashboards
+12. Perform end-to-end testing
+
+
+PHASE 1  → Project Architecture & Data Flow
+PHASE 2  → Database Design (Oracle)
+PHASE 3  → Sample Data Creation
+PHASE 4  → Informatica IICS Connections
+PHASE 5  → Source & Target Objects
+PHASE 6  → Customer Mapping
+PHASE 7  → Medicine Validation Mapping
+PHASE 8  → Prescription Validation Mapping
+PHASE 9  → Transaction Validation Mapping
+PHASE 10 → Incremental Loading
+PHASE 11 → Reject Handling
+PHASE 12 → Aggregator & Analytics Mapping
+PHASE 13 → Taskflows
+PHASE 14 → Scheduling & Notifications
+PHASE 15 → Reporting Tables
+PHASE 16 → Power BI Dashboards
+PHASE 17 → End-to-End Testing
+PHASE 18 → Hackathon Presentation Flow
+
+
+--------------------------------------------
+
+
+LAYER 1 — SOURCE LAYER
+
+This is where data originates.
+
+SOURCE 1 — ORACLE DATABASE
+
+Stores transactional business data.
+
+Contains:
+
+CUSTOMER
+PRESCRIPTION
+PHARMACY_TRANSACTION
+
+These are:
+
+structured transactional tables
+SOURCE 2 — CSV FILES
+
+Used for:
+
+inventory uploads
+bulk medicine stock updates
+
+Example:
+
+medicine_inventory.csv
+
+Why CSV?
+
+Because in real companies:
+
+inventory team uploads Excel/CSV files daily
+SOURCE 3 — REST API
+
+Used for:
+
+external supplier integration
